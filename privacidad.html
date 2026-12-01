@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Piezazo</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+         max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: 1.8rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .fecha { opacity: .7; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #8884; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #8881; }
+  a { color: #5E35B1; }
+</style>
+</head>
+<body>
+<h1>Política de privacidad de Piezazo</h1>
+<p class="fecha">Última actualización: 1 de diciembre de 2026</p>
+
+<p>Piezazo (“la app”) es un juego de rompecabezas para Android desarrollado por <strong>TERB.</strong>
+(Brayan Tarazona Sandoval, Lima, Perú). Esta política explica qué datos usa la app, para qué y cómo puedes
+pedir que se eliminen. Si tienes preguntas, escríbenos a
+<a href="mailto:brayan.tarazona.sandoval@gmail.com">brayan.tarazona.sandoval@gmail.com</a>.</p>
+
+<h2>1. Resumen</h2>
+<ul>
+  <li>No pedimos tu correo, teléfono, ubicación, contactos ni fotos.</li>
+  <li>No hace falta crear una cuenta: la app usa una sesión anónima.</li>
+  <li>La app muestra anuncios de Google AdMob y ofrece una compra opcional para quitarlos.</li>
+  <li>No vendemos tus datos.</li>
+</ul>
+
+<h2>2. Datos que se usan y para qué</h2>
+<table>
+  <tr><th>Dato</th><th>Para qué</th><th>Dónde se guarda</th></tr>
+  <tr><td><strong>Identificador anónimo</strong> (generado por Firebase Authentication)</td>
+      <td>Distinguir a los jugadores en el modo versus y aplicar las reglas de seguridad.</td>
+      <td>Servidores de Google Firebase. Las cuentas anónimas se eliminan automáticamente 30 días después de creadas.</td></tr>
+  <tr><td><strong>Nombre o apodo</strong> que escribes para jugar</td>
+      <td>Mostrárselo a tu rival en el modo versus.</td>
+      <td>En tu teléfono, y en la sala de juego del versus (Firebase Firestore) mientras exista. Usa un apodo: no escribas tu nombre completo.</td></tr>
+  <tr><td><strong>Datos de la partida versus</strong> (código de sala, imagen elegida, piezas correctas, movimientos, ganador y fecha)</td>
+      <td>Que el duelo funcione en tiempo real.</td>
+      <td>Firebase Firestore. Las salas sin rival se borran al salir; las demás pueden conservarse un tiempo y puedes pedir su eliminación.</td></tr>
+  <tr><td><strong>Preferencias del juego</strong> (dificultad, tutorial visto, compra “Quitar anuncios”)</td>
+      <td>Recordar tu configuración.</td>
+      <td>Solo en tu teléfono.</td></tr>
+  <tr><td><strong>Datos de publicidad</strong> (ID de publicidad del dispositivo, dirección IP, información del dispositivo, interacción con anuncios)</td>
+      <td>Mostrar anuncios, medir su rendimiento y prevenir fraude.</td>
+      <td>Los recopila Google AdMob según su propia política.</td></tr>
+  <tr><td><strong>Compra “Quitar anuncios”</strong></td>
+      <td>Verificar y restaurar tu compra.</td>
+      <td>La procesa Google Play. Nosotros no vemos ni guardamos los datos de tu tarjeta.</td></tr>
+  <tr><td><strong>Dirección IP al descargar imágenes</strong></td>
+      <td>Las imágenes de los rompecabezas se descargan desde GitHub Pages.</td>
+      <td>GitHub puede registrar la IP en sus servidores por seguridad, según su política.</td></tr>
+</table>
+
+<h2>3. Servicios de terceros</h2>
+<p>La app usa estos servicios, cada uno con su propia política de privacidad:</p>
+<ul>
+  <li>Google Firebase (Authentication y Firestore): <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></li>
+  <li>Google AdMob: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a></li>
+  <li>Google Play (compras): <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+  <li>GitHub Pages (imágenes): <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></li>
+</ul>
+
+<h2>4. Anuncios y tus opciones</h2>
+<p>Los anuncios pueden ser personalizados según tu ID de publicidad. Puedes reiniciar o eliminar ese ID, o
+desactivar la personalización, desde <em>Ajustes del teléfono → Google → Anuncios</em>. Si lo pide la
+normativa de tu país, la app te mostrará un formulario para dar o negar tu consentimiento.
+También puedes comprar “Quitar anuncios” para no ver publicidad.</p>
+
+<h2>5. Seguridad</h2>
+<p>Los datos viajan cifrados (HTTPS). El acceso a la base de datos está limitado por reglas de seguridad:
+cada jugador solo puede modificar su propio avance en una partida.</p>
+
+<h2>6. Conservación y eliminación de datos</h2>
+<p>Puedes borrar los datos guardados en tu teléfono desinstalando la app o desde
+<em>Ajustes → Apps → Piezazo → Almacenamiento → Borrar datos</em>. Para pedir que eliminemos tus datos de
+partidas en nuestros servidores, escríbenos a
+<a href="mailto:brayan.tarazona.sandoval@gmail.com">brayan.tarazona.sandoval@gmail.com</a>
+con el asunto “Eliminar mis datos de Piezazo”. Respondemos en un plazo máximo de 30 días.</p>
+
+<h2>7. Niños</h2>
+<p>Piezazo no está dirigida a menores de 13 años y no recopilamos a sabiendas datos de niños. Si crees que un
+menor nos dio datos, escríbenos y los eliminaremos.</p>
+
+<h2>8. Cambios en esta política</h2>
+<p>Si cambiamos esta política, publicaremos la nueva versión en esta página con su fecha de actualización.</p>
+
+<h2>9. Contacto</h2>
+<p>TERB. · Lima, Perú ·
+<a href="mailto:brayan.tarazona.sandoval@gmail.com">brayan.tarazona.sandoval@gmail.com</a></p>
+</body>
+</html>
