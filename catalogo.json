@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "puzzles": [
+    {
+      "id": "montanas",
+      "title": "Montañas al amanecer",
+      "category": "Paisajes",
+      "imageUrl": "puzzles/montanas.webp",
+      "thumbUrl": "puzzles/montanas_thumb.webp",
+      "order": 1
+    },
+    {
+      "id": "mar",
+      "title": "Atardecer en el mar",
+      "category": "Paisajes",
+      "imageUrl": "puzzles/mar.webp",
+      "thumbUrl": "puzzles/mar_thumb.webp",
+      "order": 2
+    },
+    {
+      "id": "selva",
+      "title": "Selva",
+      "category": "Paisajes",
+      "imageUrl": "puzzles/selva.webp",
+      "thumbUrl": "puzzles/selva_thumb.webp",
+      "order": 3
+    },
+    {
+      "id": "ciudad",
+      "title": "Ciudad de noche",
+      "category": "Ciudades",
+      "imageUrl": "puzzles/ciudad.webp",
+      "thumbUrl": "puzzles/ciudad_thumb.webp",
+      "order": 4
+    },
+    {
+      "id": "mosaico",
+      "title": "Mosaico geométrico",
+      "category": "Arte",
+      "imageUrl": "puzzles/mosaico.webp",
+      "thumbUrl": "puzzles/mosaico_thumb.webp",
+      "order": 5
+    },
+    {
+      "id": "mandala",
+      "title": "Mandala de colores",
+      "category": "Arte",
+      "imageUrl": "puzzles/mandala.webp",
+      "thumbUrl": "puzzles/mandala_thumb.webp",
+      "order": 6
+    }
+  ]
+}
