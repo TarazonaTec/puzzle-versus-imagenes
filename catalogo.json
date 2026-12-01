@@ -2,12 +2,100 @@
   "version": 1,
   "puzzles": [
     {
+      "id": "cusco-desde-el-aire",
+      "title": "Cusco desde el aire",
+      "category": "Paisajes del Perú",
+      "imageUrl": "puzzles/cusco-desde-el-aire.webp",
+      "thumbUrl": "puzzles/cusco-desde-el-aire_thumb.webp",
+      "order": 1
+    },
+    {
+      "id": "lago-titicaca",
+      "title": "Lago Titicaca",
+      "category": "Paisajes del Perú",
+      "imageUrl": "puzzles/lago-titicaca.webp",
+      "thumbUrl": "puzzles/lago-titicaca_thumb.webp",
+      "order": 2
+    },
+    {
+      "id": "machu-picchu",
+      "title": "Machu Picchu",
+      "category": "Paisajes del Perú",
+      "imageUrl": "puzzles/machu-picchu.webp",
+      "thumbUrl": "puzzles/machu-picchu_thumb.webp",
+      "order": 3
+    },
+    {
+      "id": "machu-picchu-entre-nubes",
+      "title": "Machu Picchu entre nubes",
+      "category": "Paisajes del Perú",
+      "imageUrl": "puzzles/machu-picchu-entre-nubes.webp",
+      "thumbUrl": "puzzles/machu-picchu-entre-nubes_thumb.webp",
+      "order": 4
+    },
+    {
+      "id": "montana-de-siete-colores",
+      "title": "Montaña de Siete Colores",
+      "category": "Paisajes del Perú",
+      "imageUrl": "puzzles/montana-de-siete-colores.webp",
+      "thumbUrl": "puzzles/montana-de-siete-colores_thumb.webp",
+      "order": 5
+    },
+    {
+      "id": "oasis-de-huacachina",
+      "title": "Oasis de Huacachina",
+      "category": "Paisajes del Perú",
+      "imageUrl": "puzzles/oasis-de-huacachina.webp",
+      "thumbUrl": "puzzles/oasis-de-huacachina_thumb.webp",
+      "order": 6
+    },
+    {
+      "id": "brochetas-de-mariscos",
+      "title": "Brochetas de mariscos",
+      "category": "Comida peruana",
+      "imageUrl": "puzzles/brochetas-de-mariscos.webp",
+      "thumbUrl": "puzzles/brochetas-de-mariscos_thumb.webp",
+      "order": 7
+    },
+    {
+      "id": "ceviche",
+      "title": "Ceviche",
+      "category": "Comida peruana",
+      "imageUrl": "puzzles/ceviche.webp",
+      "thumbUrl": "puzzles/ceviche_thumb.webp",
+      "order": 8
+    },
+    {
+      "id": "maiz-andino",
+      "title": "Maíz andino",
+      "category": "Comida peruana",
+      "imageUrl": "puzzles/maiz-andino.webp",
+      "thumbUrl": "puzzles/maiz-andino_thumb.webp",
+      "order": 9
+    },
+    {
+      "id": "alpacas-en-el-campo",
+      "title": "Alpacas en el campo",
+      "category": "Animales",
+      "imageUrl": "puzzles/alpacas-en-el-campo.webp",
+      "thumbUrl": "puzzles/alpacas-en-el-campo_thumb.webp",
+      "order": 10
+    },
+    {
+      "id": "llama-en-machu-picchu",
+      "title": "Llama en Machu Picchu",
+      "category": "Animales",
+      "imageUrl": "puzzles/llama-en-machu-picchu.webp",
+      "thumbUrl": "puzzles/llama-en-machu-picchu_thumb.webp",
+      "order": 11
+    },
+    {
       "id": "montanas",
       "title": "Montañas al amanecer",
       "category": "Paisajes",
       "imageUrl": "puzzles/montanas.webp",
       "thumbUrl": "puzzles/montanas_thumb.webp",
-      "order": 1
+      "order": 12
     },
     {
       "id": "mar",
@@ -15,7 +103,7 @@
       "category": "Paisajes",
       "imageUrl": "puzzles/mar.webp",
       "thumbUrl": "puzzles/mar_thumb.webp",
-      "order": 2
+      "order": 13
     },
     {
       "id": "selva",
@@ -23,7 +111,7 @@
       "category": "Paisajes",
       "imageUrl": "puzzles/selva.webp",
       "thumbUrl": "puzzles/selva_thumb.webp",
-      "order": 3
+      "order": 14
     },
     {
       "id": "ciudad",
@@ -31,7 +119,7 @@
       "category": "Ciudades",
       "imageUrl": "puzzles/ciudad.webp",
       "thumbUrl": "puzzles/ciudad_thumb.webp",
-      "order": 4
+      "order": 15
     },
     {
       "id": "mosaico",
@@ -39,7 +127,7 @@
       "category": "Arte",
       "imageUrl": "puzzles/mosaico.webp",
       "thumbUrl": "puzzles/mosaico_thumb.webp",
-      "order": 5
+      "order": 16
     },
     {
       "id": "mandala",
@@ -47,7 +135,7 @@
       "category": "Arte",
       "imageUrl": "puzzles/mandala.webp",
       "thumbUrl": "puzzles/mandala_thumb.webp",
-      "order": 6
+      "order": 17
     }
   ]
 }
