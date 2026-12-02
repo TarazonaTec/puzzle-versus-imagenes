@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "puzzles": [
     {
       "id": "cusco-desde-el-aire",
@@ -88,6 +88,38 @@
       "imageUrl": "puzzles/llama-en-machu-picchu.webp",
       "thumbUrl": "puzzles/llama-en-machu-picchu_thumb.webp",
       "order": 11
+    },
+    {
+      "id": "balon-en-el-cesped",
+      "title": "Balón en el césped",
+      "category": "Fútbol",
+      "imageUrl": "puzzles/balon-en-el-cesped.webp",
+      "thumbUrl": "puzzles/balon-en-el-cesped_thumb.webp",
+      "order": 12
+    },
+    {
+      "id": "botin-sobre-el-balon",
+      "title": "Botín sobre el balón",
+      "category": "Fútbol",
+      "imageUrl": "puzzles/botin-sobre-el-balon.webp",
+      "thumbUrl": "puzzles/botin-sobre-el-balon_thumb.webp",
+      "order": 13
+    },
+    {
+      "id": "estadio-lleno",
+      "title": "Estadio lleno",
+      "category": "Fútbol",
+      "imageUrl": "puzzles/estadio-lleno.webp",
+      "thumbUrl": "puzzles/estadio-lleno_thumb.webp",
+      "order": 14
+    },
+    {
+      "id": "tres-balones",
+      "title": "Tres balones",
+      "category": "Fútbol",
+      "imageUrl": "puzzles/tres-balones.webp",
+      "thumbUrl": "puzzles/tres-balones_thumb.webp",
+      "order": 15
     }
   ]
 }
