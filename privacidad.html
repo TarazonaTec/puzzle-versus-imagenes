@@ -31,7 +31,7 @@ pedir que se eliminen. Si tienes preguntas, escríbenos a
 <ul>
 <li>No pedimos tu correo, teléfono, ubicación ni contactos.</li>
 <li>No hace falta crear una cuenta: la app usa una sesión anónima.</li>
-<li>Solo si tú lo eliges, puedes usar una foto propia en un duelo versus: la ve únicamente tu rival y se borra al terminar el duelo.</li>
+<li>Solo si tú lo eliges, puedes usar una foto propia en un duelo versus (la ve únicamente tu rival y se borra al terminar) o en un reto a tus amigos (la ve quien tenga el enlace y se borra a los 7 días).</li>
 <li>La app muestra anuncios de Google AdMob y ofrece una compra opcional para quitarlos.</li>
 <li>No vendemos tus datos.</li>
 </ul>
@@ -48,6 +48,9 @@ pedir que se eliminen. Si tienes preguntas, escríbenos a
 <tr><td><strong>Foto propia para el versus</strong> (opcional)</td>
 <td>Si al crear una sala eliges “Usar mi foto”, la app recorta y reduce la foto que tú seleccionas y la comparte con tu rival para que ambos armen ese rompecabezas. La app no accede al resto de tu galería: usa el selector de fotos del sistema.</td>
 <td>Firebase Firestore, solo durante el duelo. Se borra automáticamente al terminar el duelo o si sales de la sala antes de que entre tu rival; si eso falla (por ejemplo, sin conexión), se borra la próxima vez que abras la app.</td></tr>
+<tr><td><strong>Retos a amigos</strong> (opcional: “Retar a un amigo”)</td>
+<td>Que tus amigos jueguen la misma imagen cuando quieran y comparen tiempos. Se guardan tu apodo, tu tiempo, tus movimientos, la imagen elegida y los resultados de quienes acepten el reto. Si usas una foto propia, se guarda una copia reducida para que tus amigos puedan jugarla. Lo ve cualquiera que tenga el enlace del reto.</td>
+<td>Firebase Firestore durante 7 días; después se borra (la próxima vez que abras la app). Puedes pedir que se borre antes escribiéndonos.</td></tr>
 <tr><td><strong>Denuncias de fotos</strong></td>
 <td>Si tu rival denuncia una foto como inapropiada, guardamos una copia de esa foto, el código de la sala y los identificadores anónimos de ambos jugadores para revisarla.</td>
 <td>Firebase Firestore. Solo el desarrollador puede verlas; se eliminan después de revisarlas (como máximo 90 días).</td></tr>
@@ -89,7 +92,7 @@ También puedes comprar “Quitar anuncios” para no ver publicidad.</p>
 
 <h2>5. Fotos propias: reglas de uso</h2>
 <p>No subas fotos inapropiadas (violencia, desnudos, odio, acoso) ni fotos de otras personas sin su permiso.
-Tu rival puede denunciar una foto desde el duelo: al hacerlo sale de la partida, la foto deja de mostrarse y
+Tu rival (o quien reciba tu reto) puede denunciar una foto desde el duelo o el reto: al hacerlo sale de la partida, la foto deja de mostrarse y
 revisamos la denuncia.</p>
 
 <h2>6. Seguridad</h2>
